@@ -1,0 +1,15 @@
+{
+  "brand": "Aurvana",
+  "tagline": "We build brands that move.",
+  "valueProp": "A creative studio specializing in branding, marketing, and building/optimizing online presence for businesses.",
+  "audience": "Small to mid-size businesses, startups, and established brands seeking identity, digital marketing, and web presence.",
+  "vibe": ["cinematic", "editorial", "premium"],
+  "archetype": "Editorial / Awwwards",
+  "sections": ["hero", "marquee", "services", "selected-work", "stats", "studio", "cta", "footer"],
+  "imagery": "Cinematic photography + bold typographic",
+  "colorSeed": "#FF4D17",
+  "fonts": {
+    "display": "Fraunces",
+    "body": "Inter"
+  }
+}
